@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventory Registration</title>
+    <style>
+        body { font-family: "Times New Roman", Times, serif; margin: 20px; }
+        h1 { font-size: 24pt; margin-bottom: 20px; }
+        label { display: block; margin-top: 10px; font-size: 14pt; }
+        input[type="text"], textarea { width: 300px; margin-bottom: 10px; }
+        textarea { height: 80px; width: 500px; }
+        .btn { margin-top: 20px; padding: 5px 15px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <h1>Inventory Registration</h1>
+
+    <form action="/register" method="POST" enctype="multipart/form-data">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="inventory_name" required>
+
+        <label for="description">Description:</label>
+        <textarea id="description" name="description"></textarea>
+
+        <label for="photo">Photo:</label>
+        <input type="file" id="photo" name="photo" accept="image/jpeg">
+
+        <br>
+        <input type="submit" value="Register" class="btn">
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventory Search</title>
+    <style>
+        body { font-family: "Times New Roman", Times, serif; margin: 20px; }
+        h1 { font-size: 24pt; margin-bottom: 20px; }
+        .search-container { display: flex; align-items: center; gap: 10px; font-size: 14pt; }
+        input[type="text"] { width: 250px; padding: 3px; }
+    </style>
+</head>
+<body>
+
+    <h1>Inventory Search</h1>
+
+    <form action="/search" method="POST">
+        <div class="search-container">
+            <label for="id">ID:</label>
+            <input type="text" id="id" name="id" required>
+            
+            <input type="checkbox" id="has_photo" name="has_photo">
+            <label for="has_photo">Include photo in description</label>
+            
+            <input type="submit" value="Search">
+        </div>
+    </form>
+
+</body>
+</html>
